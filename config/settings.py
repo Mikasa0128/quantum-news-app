@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-(u%vswri0m0ud)@dlpmcsboqaw6!)@+l$4s@1hinai%(*ozf6b
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['quantum-news-app.onrender.com']
+ALLOWED_HOSTS = ['quantum-news-app.onrender.com','127.0.0.1']
 
 
 # Application definition
@@ -37,6 +37,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'news_app',
 ]
 
 MIDDLEWARE = [
